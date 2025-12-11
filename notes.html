@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Notes 🌻</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <button class="logout" id="logoutBtn">Logout</button>
+    <h2>My Notes 🌻</h2>
+
+    <!-- Note Form -->
+    <div class="form-row">
+      <input type="text" id="title" placeholder="Title">
+      <textarea id="content" rows="4" placeholder="Write something..."></textarea>
+      <input type="datetime-local" id="reminderDate">
+
+      <div style="display:flex; gap:8px;">
+        <button id="addBtn">Add Note</button>
+        <button id="updateBtn" style="display:none; background:#a67c00; color:white;">Update</button>
+      </div>
+    </div>
+
+    <!-- Notes list -->
+    <div id="notes"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

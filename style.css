@@ -1,0 +1,121 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins, Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height:100vh;
+  background: linear-gradient(rgba(255,240,200,0.85), rgba(255,235,180,0.85)),
+              url('sunflower-bg.jpg') center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+}
+
+.container {
+  width:380px;
+  background:rgba(255,255,255,0.95);
+  padding:22px;
+  border-radius:16px;
+  box-shadow:0 10px 30px rgba(0,0,0,.12);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+h2 {
+  color:#b87300;
+  margin-bottom:6px;
+  text-align:center;
+}
+
+input, textarea {
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid #e6d7a0;
+  background:rgba(255,250,240,0.8);
+  margin-bottom:6px;
+}
+
+button {
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  background:#ffd87a;
+  font-weight:700;
+  cursor:pointer;
+}
+
+button:hover { filter:brightness(.95); }
+
+.logout {
+  background:#e76a6a;
+  color:white;
+  align-self:flex-end;
+}
+
+#notes {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  max-height:360px;
+  overflow:auto;
+  padding-top:6px;
+}
+
+.note {
+  background:rgba(255,245,220,0.9);
+  padding:10px;
+  border-radius:10px;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  border:1px solid rgba(200,150,40,0.15);
+}
+
+.note .meta {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.note .actions {
+  display:flex;
+  gap:6px;
+}
+
+.small-btn {
+  padding:6px 8px;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  background:#ffb84d;
+  color:#4b2b00;
+}
+
+.small-btn.danger {
+  background:#f56a6a;
+  color:white;
+}
+
+.empty {
+  color:#7b5a00;
+  text-align:center;
+  padding:20px;
+}
+
+/* Reminder styling */
+.reminder {
+  font-size:0.85rem;
+  color:#b35c00;
+  margin-top:4px;
+  background: rgba(255,220,180,0.3);
+  padding:4px 6px;
+  border-radius:6px;
+  align-self:flex-start;
+}
